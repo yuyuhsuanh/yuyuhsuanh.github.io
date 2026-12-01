@@ -216,3 +216,19 @@ footer {
     font-size: 0.85rem;
   }
 }
+
+.model-figure {
+  margin: 1.25rem 0;
+}
+
+.model-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.model-figure figcaption {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+}
